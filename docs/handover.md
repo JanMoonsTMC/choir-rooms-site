@@ -94,7 +94,7 @@ How to run, change and deploy the site safely:
 - A change reaches the live site through `main`. Never use Vercel's "Promote to Production": use
   Redeploy, and check that the build log shows `MIGRATIONS: verified committed migrations`.
 - **How a change goes live:** A change to the code goes live through a branch and a pull request
-  with its preview and its AI note. Its author waits for the starter's checks, reads what they say,
+  with its preview. Its author waits for the starter's checks, reads what they say,
   and merges it into `main`. A review is optional: we ask the other member for one when a change touches
   the booking. After the merge, the author reads the production build log. Our documents go straight to
   `main`.

@@ -43,21 +43,12 @@ goes wrong.
 The author of a pull request merges it when all of this is true:
 
 - The author tried the change on its preview, at a narrow width too when something visible changed.
-- Its AI note is filled in.
 - The starter's checks have finished. The author read what they say, and fixed what a red check found
   when that was possible.
 - A change to the content model has its migration. Only the content-model pair creates migrations.
 
 We ask the other member for a review when a change touches the booking. Our documents go straight to
 `main`, without a pull request.
-
-## The AI note
-
-Every pull request has the section *AI note: what I asked AI, and what I checked*, under that exact
-heading. The note is one or two lines and has two parts: *What I asked AI* and *What I checked*. When
-no AI tool was used, the note says "No AI used".
-
-- **How we check what an AI tool wrote before we use it:** We run it and read it before we merge it.
 
 ## When someone stops contributing
 
